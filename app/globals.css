@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #00B4FF;
+  --accent: #6CE8FF;
+  --text: #E8EEF3;
+  --bg-start: #030712;
+  --bg-mid: #0B1B2C;
+  --bg-end: #102F44;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow-x: hidden;
+  color: var(--text);
+}
+
+body {
+  background: #000000;
+}
+
+
